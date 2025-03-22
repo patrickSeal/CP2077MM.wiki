@@ -7,4 +7,4 @@ Welcome to the CP2077MM wiki!
 
 ## II Deinstallation
 ﻿* Delete the directory where you installed the mod
-﻿* Delete the "CP2077ModManager" directory in "C:\ProgramData\"
+* ﻿Delete the "CP2077ModManager" directory in "C:\ProgramData\"
